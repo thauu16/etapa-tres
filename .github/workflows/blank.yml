@@ -1,0 +1,10 @@
+git add .
+git commit -m "fix(login): corrige incompatibilidade do botão de login no Safari"
+
+git add .
+git commit -m "feat(profile): adiciona tela de histórico de pedidos"
+
+git add .
+git commit -m "feat(api)!: renomeia campo userName para fullName"
+
+  
